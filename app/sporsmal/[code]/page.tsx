@@ -34,7 +34,7 @@ export default function AudiencePage({
       .catch((e) => setLoadErr(humanError(e)));
   }, [code]);
 
-  const { state, refetch } = useSessionState(session?.id ?? null);
+  const { state, refetch } = useSessionState(session?.id ?? null, null, true);
 
   const [text, setText] = useState("");
   const [sending, setSending] = useState(false);
